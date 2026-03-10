@@ -1,0 +1,13 @@
+"""Docker ignore file."""
+
+node_modules
+dist
+.env
+.env.local
+.git
+.gitignore
+.DS_Store
+npm-debug.log
+yarn-error.log
+.vscode
+.idea

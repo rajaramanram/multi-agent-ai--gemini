@@ -1,0 +1,12 @@
+"""MCP Server requirements."""
+
+# Model Context Protocol
+mcp==0.1.0
+
+# Web Search
+requests==2.31.0
+beautifulsoup4==4.12.2
+
+# Async
+httpx==0.25.2
+asyncio==3.4.3

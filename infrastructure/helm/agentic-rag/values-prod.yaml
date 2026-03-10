@@ -1,0 +1,28 @@
+"""Helm values for production."""
+
+replicaCount: 3
+
+image:
+  repository: agentic-rag-backend
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: LoadBalancer
+  port: 8000
+
+postgresql:
+  enabled: true
+  auth:
+    username: prod_user
+    password: changeme
+    database: agentic_rag
+  primary:
+    persistence:
+      enabled: true
+      size: 20Gi
+
+redis:
+  enabled: true
+  replica:
+    replicaCount: 2

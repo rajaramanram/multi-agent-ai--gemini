@@ -1,0 +1,22 @@
+"""Helm values for development."""
+
+replicaCount: 1
+
+image:
+  repository: agentic-rag-backend
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8000
+
+postgresql:
+  enabled: true
+  auth:
+    username: agentic_user
+    password: agentic_password
+    database: agentic_rag
+
+redis:
+  enabled: true

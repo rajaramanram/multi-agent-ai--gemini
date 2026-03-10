@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2026-02-10T19:37:54.893043",
+    "endpoint": "/health",
+    "method": "GET",
+    "status": "FAIL",
+    "details": "HTTPConnectionPool(host='localhost', port=8000): Read timed out. (read timeout=5)"
+  },
+  {
+    "timestamp": "2026-02-10T19:38:01.952328",
+    "endpoint": "/chat/conversations",
+    "method": "GET",
+    "status": "FAIL",
+    "details": "HTTPConnectionPool(host='localhost', port=8000): Read timed out. (read timeout=5)"
+  },
+  {
+    "timestamp": "2026-02-10T19:38:09.026948",
+    "endpoint": "/chat/conversations",
+    "method": "POST",
+    "status": "FAIL",
+    "details": "HTTPConnectionPool(host='localhost', port=8000): Read timed out. (read timeout=5)"
+  },
+  {
+    "timestamp": "2026-02-10T19:38:41.090368",
+    "endpoint": "/chat/message",
+    "method": "POST",
+    "status": "FAIL",
+    "details": "HTTPConnectionPool(host='localhost', port=8000): Read timed out. (read timeout=30)"
+  },
+  {
+    "timestamp": "2026-02-10T19:38:56.731115",
+    "endpoint": "/chat/stream",
+    "method": "POST",
+    "status": "FAIL",
+    "details": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "timestamp": "2026-02-10T19:39:08.777187",
+    "endpoint": "/search/",
+    "method": "POST",
+    "status": "FAIL",
+    "details": "HTTPConnectionPool(host='localhost', port=8000): Read timed out. (read timeout=10)"
+  }
+]

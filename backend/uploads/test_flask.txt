@@ -1,0 +1,64 @@
+Flask Framework Overview
+
+Flask is a lightweight WSGI web application framework written in Python. It is designed to make getting started quick and easy, with the ability to scale up to complex applications.
+
+Key Features:
+- Built-in development server and debugger
+- Integrated unit testing support
+- RESTful request dispatching
+- Jinja2 templating
+- Secure cookies support
+- WSGI 1.0 compliant
+- Unicode-based
+
+Basic Flask Application:
+A minimal Flask application looks like this:
+
+from flask import Flask
+app = Flask(__name__)
+
+@app.route('/')
+def hello_world():
+    return 'Hello, World!'
+
+Flask uses decorators to bind functions to URLs. The route() decorator is used to bind a function to a URL.
+
+Routing:
+Flask supports dynamic routing where you can capture values from the URL:
+
+@app.route('/user/<username>')
+def show_user_profile(username):
+    return f'User {username}'
+
+HTTP Methods:
+By default, routes only answer to GET requests. You can use the methods argument to handle different HTTP methods:
+
+@app.route('/login', methods=['GET', 'POST'])
+def login():
+    if request.method == 'POST':
+        return do_the_login()
+    else:
+        return show_the_login_form()
+
+Templates:
+Flask uses Jinja2 as its template engine. You can render templates using the render_template() function:
+
+from flask import render_template
+
+@app.route('/hello/<name>')
+def hello(name=None):
+    return render_template('hello.html', name=name)
+
+Database Integration:
+Flask can work with various databases. Flask-SQLAlchemy is a popular extension for database operations:
+
+from flask_sqlalchemy import SQLAlchemy
+
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///example.db'
+db = SQLAlchemy(app)
+
+class User(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    username = db.Column(db.String(80), unique=True, nullable=False)
+
+Flask is ideal for small to medium web applications and APIs.

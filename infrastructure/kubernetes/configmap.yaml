@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: agentic-config
+  namespace: agentic-rag
+data:
+  APP_NAME: "Technology Agentic RAG System"
+  DEBUG: "false"
+  LOG_LEVEL: "INFO"
